@@ -1,0 +1,3 @@
+# Narzędzie do analizy danych statystycznych
+
+Aplikacja umożliwiająca: importowanie zbiorów danych liczbowych z plików w formacie CSV lub JSON (lub dowolnej innej warstwy trwałości danych), przeprowadzenie podstawowej walidacji i czyszczenia zbioru danych, obliczenie wybranych statystyk opisowych oraz zaprezentowanie wybranych wyników w formie graficznej lub w formie ustrukturyzowanej, możliwej do odczytu przez systemy zewnętrzne.

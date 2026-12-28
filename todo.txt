@@ -1,0 +1,22 @@
+Main:
+- import danych z csv i json
+- walidacja danych
+- czyszczenie zbioru danych 
+- obliczenie wybranych statystyk OPISOWYCH
+- wykresy i/lub JSON z wynikami (do pobrania)
+
+Z kryteriów oceny:
+- hermatyzacja danych (np. modyfikatory dostepu)
+- przynajmniej jedna klasa abstraktycjna
+- wykorzystanie mechanizmow dziedziczenia
+- min. jeden interfejs z dwoma implementacjami
+- polimorfizm, np. poprzez wybór algorytmu, modelu, rozkladu
+- podzial kodu na pakiety Java/odpowiedniki w wybranej technologii
+- wykorzystanie praktyk SOLID
+- implementacja powinna umożliwić dodanie np.: nowego algorytmu, nowego modelu, strategii symulacji lub przetwarzania danych BEZ konieczności modyfikowania głównego przebiegu działania aplikacji (np. poprzez nową implementację istniejącego interfejsu badz klasy abstrakcyjnej)
+- zapis/odczyt danych z plików
+- interfejs graficzny umozliwjajacy konfiguracje
+- obsługa błędów, przy najmniej jeden własny wyjątek
+- LOGOWANIE błędów do pliku lub innej trwałej alternatywy
+- dodatkowe punkty za wielowątkowość lub elementy programowania asychronicznego
+
