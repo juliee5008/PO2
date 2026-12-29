@@ -1,0 +1,25 @@
+input[type="file"]{
+    display: block;
+    margin-bottom: 15px;
+    margin-top: 15px;
+}
+
+input[type="text"]{
+    display: block;
+    margin: 10px;
+    margin-bottom: 0;
+}
+
+input[type="checkbox"], label[for="skipline"], label[for="header"]{
+    margin: 10px;
+    margin-right: 0px;
+    margin-top: 7px;
+    margin-bottom: 0;;
+}
+
+#csv_options_block{
+    display: none;
+}
+
+
+

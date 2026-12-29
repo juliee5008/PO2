@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <meta charset="UTF-8">
+    <script src="https://cdn.jsdelivr.net/npm/papaparse@5.7.2/papaparse.min.js"></script>
+    <script src="odczyt.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Analiza danych statystycznych</title>
+</head>
+<body>
+    <h1>Analiza danych statystycznych</h1>
+    <p>Prześlij plik z danymi (CSV lub JSON):</p>
+    <form id="form_block">
+        <input type="file" name="dane" id="dane">
+        <input type="button" value="Prześlij" onclick="wczytaj()">
+    </form>
+    <!--
+    
+    TODO:
+        - detekcja w jakich kolumnach dane liczbowe
+        - wybor przez uzytkownika, dla ktorych kolumn danych chce wyswietlic dane statystczne
+        - wybor, jakie statystyki chce wyswietlic
+        - asynchronicznie zeby stale na zywo zmieniac ktore statystyki są wyswietlane
+        - css
+        - poproszenie o delimiter jesli papaparse nie wykryje w przypadku csv
+        - lepsza konwersja json -> csv lub na tablice
+
+    -->
+</body>
+</html>

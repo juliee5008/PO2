@@ -20,3 +20,14 @@ Z kryteriów oceny:
 - LOGOWANIE błędów do pliku lub innej trwałej alternatywy
 - dodatkowe punkty za wielowątkowość lub elementy programowania asychronicznego
 
+wlasne:
+- detekcja w jakich kolumnach dane liczbowe
+- wybor przez uzytkownika, dla ktorych kolumn danych chce wyswietlic dane statystczne
+- wybor, jakie statystyki chce wyswietlic
+- asynchronicznie zeby stale na zywo zmieniac ktore statystyki są wyswietlane
+- css
+- poproszenie o delimiter jesli papaparse nie wykryje w przypadku csv
+- lepsza konwersja json -> csv lub na tablice
+
+fanaberie:
+- wklejenie danych w polu tekstowym jako alternatywa do przesylania pliku
