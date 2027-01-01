@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pl">
 <head>
-    
     <meta charset="UTF-8">
     <script src="https://cdn.jsdelivr.net/npm/papaparse@5.7.2/papaparse.min.js"></script>
     <script src="odczyt.js"></script>
+    <script src="wyswietlanie.js"></script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
     <title>Analiza danych statystycznych</title>
@@ -16,6 +16,13 @@
         <input type="file" name="dane" id="dane">
         <input type="button" value="Prześlij" onclick="wczytaj()">
     </form>
+
+    <div id="wczytane_display" hidden>
+        <p>Pomyślnie wczytano. Automatycznie wykryto dane liczbowe. Wybierz pola, dla których chcesz wyświetlić statystyki:</p>
+        <input type="text" list="lista_wyboru" id="input_wybor_naglowka" placeholder="Wybierz pole">
+        <datalist id="lista_wyboru"></datalist>
+        <button id="button_wybor_naglowka" onclick="statystyki()">Wybierz</button>
+    </div>
     <!--
     
     TODO:

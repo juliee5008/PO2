@@ -28,6 +28,7 @@ wlasne:
 - css
 - poproszenie o delimiter jesli papaparse nie wykryje w przypadku csv
 - lepsza konwersja json -> csv lub na tablice
+- odczyt z .txt jesli wyglada jak csv
 
 fanaberie:
 - wklejenie danych w polu tekstowym jako alternatywa do przesylania pliku
